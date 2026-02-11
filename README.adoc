@@ -1,0 +1,4 @@
+= POC N8N
+
+Les credentials pour l'usage de Gemini sont ceux du compte "work" et retrouvable dans https://aistudio.google.com/api-keys
+
